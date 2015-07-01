@@ -1,0 +1,1 @@
+This package was originally hosted at [Google Code](http://code.google.com/p/pybeanstalk). That location is considered deprecated and unmaintained due to Google discontinuing the Google Code service in 2015.
