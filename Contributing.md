@@ -7,7 +7,8 @@ If you would like to contribute code to this project, please preferably do so in
 Please:
 
 * roughly follow PEP 8
-* be willing to explain your code if I ask
+* be willing to run the tests before submitting a pull request
+* be willing to explain your code when asked
 
 ## Bugs/Feature requests
 
