@@ -4,3 +4,5 @@ The tests use [Nose](http://nose.readthedocs.org). To run the tests:
 * cd to the ```tests``` directory of pybeanstalk package
 * check that settings in ```tests.cfg``` match with your system (mainly the path to beanstalkd binary)
 * run ```nosetests``` (Nose installs itself in ```bin``` of your system/Python install/virtualenv whatever you're using)
+
+Note: to disable nose log capturing, add ```--nocapture``` and/or ```--nologcapture```
