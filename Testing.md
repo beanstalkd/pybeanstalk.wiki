@@ -1,4 +1,4 @@
-The tests use [Nose](http://nose.readthedocs.org). To run the tests:
+Most of the tests use [Nose](http://nose.readthedocs.org). To run the tests:
 
 * make sure you have prerequisites, ie. Python & beanstalkd & pybeanstalk source & nose installed
 * cd to the ```tests``` directory of pybeanstalk package
@@ -6,3 +6,9 @@ The tests use [Nose](http://nose.readthedocs.org). To run the tests:
 * run ```nosetests``` (Nose installs itself in ```bin``` of your system/Python install/virtualenv whatever you're using)
 
 Note: to disable nose log capturing, add ```--nocapture``` and/or ```--nologcapture```
+
+Twisted client tests use Twisted Trial. To run:
+
+* check prerequisites as in above
+* cd to the ```tests``` directory of pybeanstalk package
+* run ```trial test_Twisted.py```
