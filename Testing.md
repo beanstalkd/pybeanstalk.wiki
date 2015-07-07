@@ -1,3 +1,5 @@
+(also see the Makefile for convenience shortcuts)
+
 Most of the tests use [Nose](http://nose.readthedocs.org). To run the tests:
 
 * make sure you have prerequisites, ie. Python & beanstalkd & pybeanstalk source & nose installed
