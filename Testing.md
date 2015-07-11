@@ -1,4 +1,4 @@
-(also see the Makefile for convenience shortcuts: you can just run 'make test' or make 'test-twisted')
+(TL;DR: see the Makefile for convenience shortcuts: you can just run 'make test' or make 'test-twisted')
 
 Most of the tests use [Nose](http://nose.readthedocs.org). To run the tests:
 
